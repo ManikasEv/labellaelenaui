@@ -7,59 +7,61 @@ import { isWeekdayClosed } from './openingHours'
  */
 export const lunchMenuWeeks = [
   {
-    id: '2026-w46',
-    validFrom: '2026-11-09',
-    validUntil: '2026-11-15',
+    id: '2026-w49',
+    validFrom: '2026-11-30',
+    validUntil: '2026-12-06',
     starter: {
       name: 'Suppe oder Salat',
     },
     mains: [
       {
-        name: 'Kalbsbratwurst 200 g',
-        description: 'Mit cremigem Kartoffelstock und Zwiebelsauce',
+        name: 'Rindsgeschnetzeltes',
+        description: 'Mit Nudeln und Gemüse',
         price: '22.50',
       },
       {
-        name: 'Cremiges Risotto mit Wirsing',
+        name: 'Gnocchi alla Sorrentina',
+        description: 'Mit Tomatensauce und Mozzarella',
         price: '19.50',
       },
     ],
   },
   {
-    id: '2026-w47',
-    validFrom: '2026-11-16',
-    validUntil: '2026-11-22',
+    id: '2026-w50',
+    validFrom: '2026-12-07',
+    validUntil: '2026-12-13',
     starter: {
       name: 'Suppe oder Salat',
     },
     mains: [
       {
-        name: 'Pouletbrust an Safransauce',
-        description: 'Mit Kartoffeln und Gemüse',
+        name: 'Rindsbraten',
+        description: 'Mit Ofenkartoffeln und Gemüse',
         price: '22.50',
       },
       {
-        name: 'Ravioli Ricotta e Spinaci',
-        description: 'An Salbei-Buttersauce',
+        name: 'Rigatoni Alfredo',
+        description: 'An cremiger Käsesauce',
         price: '19.50',
       },
     ],
   },
   {
-    id: '2026-w48',
-    validFrom: '2026-11-23',
-    validUntil: '2026-11-29',
+    id: '2026-w51',
+    validFrom: '2026-12-14',
+    validUntil: '2026-12-20',
     starter: {
       name: 'Suppe oder Salat',
     },
     mains: [
       {
-        name: 'Schweinskotelett an Rahmsauce',
-        description: 'Mit Tagliatelle und Gemüse',
+        name: 'Ossobuco vom Schwein',
+        description: 'Mit Kartoffelstock und Gemüse',
         price: '22.50',
       },
       {
-        name: 'Penne alla Vodka',
+        name: 'Penne all’arrabbiata',
+        description: 'An pikanter Tomatensauce',
         price: '19.50',
       },
     ],
