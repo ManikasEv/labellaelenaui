@@ -15,13 +15,13 @@ export const lunchMenuWeeks = [
     },
     mains: [
       {
-        name: 'Rindsgeschnetzeltes',
-        description: 'Mit Nudeln und Gemüse',
+        name: 'Rindsbraten',
+        description: 'Mit Ofenkartoffeln und Gemüse',
         price: '22.50',
       },
       {
-        name: 'Gnocchi alla Sorrentina',
-        description: 'Mit Tomatensauce und Mozzarella',
+        name: 'Rigatoni Alfredo',
+        description: 'An cremiger Käsesauce',
         price: '19.50',
       },
     ],
@@ -35,13 +35,13 @@ export const lunchMenuWeeks = [
     },
     mains: [
       {
-        name: 'Rindsbraten',
-        description: 'Mit Ofenkartoffeln und Gemüse',
+        name: 'Ossobuco vom Schwein',
+        description: 'Mit Kartoffelstock und Gemüse',
         price: '22.50',
       },
       {
-        name: 'Rigatoni Alfredo',
-        description: 'An cremiger Käsesauce',
+        name: 'Penne all’arrabbiata',
+        description: 'An pikanter Tomatensauce',
         price: '19.50',
       },
     ],
@@ -55,13 +55,13 @@ export const lunchMenuWeeks = [
     },
     mains: [
       {
-        name: 'Ossobuco vom Schwein',
-        description: 'Mit Kartoffelstock und Gemüse',
+        name: 'Rindsgeschnetzeltes',
+        description: 'Mit Nudeln und Gemüse',
         price: '22.50',
       },
       {
-        name: 'Penne all’arrabbiata',
-        description: 'An pikanter Tomatensauce',
+        name: 'Gnocchi alla Sorrentina',
+        description: 'Mit Tomatensauce und Mozzarella',
         price: '19.50',
       },
     ],
