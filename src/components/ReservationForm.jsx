@@ -2,7 +2,7 @@ import { useState, useMemo, useEffect } from 'react'
 import { submitReservation } from '../api/reservations'
 import { notifyRestaurantViaWeb3Forms } from '../api/notifyRestaurant'
 import { fetchPublicBlockedDates } from '../api/blockedDates'
-import { getActiveBlockedDateNotices } from '../data/blockedDateNotices'
+import { getActiveBlockedDateNotices, getNoticeBlockedDates } from '../data/blockedDateNotices'
 import { getAvailableDates, getTimeSlotsForDate } from '../data/openingHours'
 import ReservationCalendar from './ReservationCalendar'
 import ReservationTimePicker from './ReservationTimePicker'
@@ -41,7 +41,10 @@ export default function ReservationForm({ onSuccess }) {
   const [loading, setLoading] = useState(false)
 
   useEffect(() => {
-    fetchPublicBlockedDates().then(setBlockedDates)
+    fetchPublicBlockedDates().then((apiDates) => {
+      const merged = [...new Set([...apiDates, ...getNoticeBlockedDates()])]
+      setBlockedDates(merged)
+    })
   }, [])
 
   const availableDates = useMemo(
